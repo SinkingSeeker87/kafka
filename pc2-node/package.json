@@ -1,0 +1,13 @@
+{
+  "name": "pc2-node",
+  "version": "1.0.0",
+  "description": "PC2 del anillo Kafka: recibe de PC1 y reenvia a PC3",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "kafkajs": "^2.2.4"
+  }
+}

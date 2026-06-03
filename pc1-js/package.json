@@ -1,0 +1,13 @@
+{
+  "name": "pc1-js",
+  "version": "1.0.0",
+  "description": "PC1 del anillo Kafka: inicia el mensaje y mide el tiempo de vuelta",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "kafkajs": "^2.2.4"
+  }
+}
